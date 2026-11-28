@@ -1,4 +1,4 @@
-# webhooktest-net
+# WebhookTest
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,111 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-webhooktest-net is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://webhooktest.net/
+WebhookTest.net provides a free online webhook and callback testing service that lets developers create temporary public endpoints, inspect live HTTP requests, and configure custom responses without any sign‑up. It supports real‑time debugging of integrations, offers a simple UI for viewing headers, payloads, and source IPs, and includes features like custom status codes, response bodies, and retention policies for test data. Ideal for development and QA, the platform ensures safe testing by advising against sending production secrets to the public endpoints.
+
+**Areas:** Webhook · Testing · Developer Tools · Free Service · No Signup
+
+## WebhookTest on APIs.io
+
+Everything profiled for WebhookTest is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/webhooktest-net/](https://apis.io/providers/webhooktest-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [MCP Server](https://apis.io/apis/webhooktest-net/mcp-server/) — Provides a stateless Model Context Protocol over streamable HTTP with tools for creating, listing, and managing webhook buckets. No authentication required.
+- [WebhookTest API](https://apis.io/apis/webhooktest-net/webhooktest-net-api/) — WebhookTest API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [PostPaymentSucceededRequest](https://apis.io/schemas/webhooktest-net/webhooktest-net-post-payment-succeeded-request/)
+- [PostSyntheticDemoCompareMainRequest](https://apis.io/schemas/webhooktest-net/webhooktest-net-post-synthetic-demo-compare-main-request/)
+- [PostWebhookBucketidRequest](https://apis.io/schemas/webhooktest-net/webhooktest-net-post-webhook-bucketid-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Webhooktest Net Context](https://apis.io/jsonld/webhooktest-net/webhooktest-net-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [WebhookTest API Rules](https://apis.io/rules/webhooktest-net/webhooktest-net-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WebhookTest Domain Security](https://apis.io/security/webhooktest-net/webhooktest-net-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://webhooktest.net/)
+- [Documentation](https://webhooktest.net/guides/mcp-webhook-inspector)
+- [Blog](https://webhooktest.net/blog)
+- [Security](https://webhooktest.net/security)
+- [Privacy policy](https://webhooktest.net/privacy)
+
+## API Evangelist rating
+
+**Kin Score 32.2** — thin · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 45.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 10.5 |
+
+**Agent readiness 17.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/webhooktest-net/](https://apis.io/providers/webhooktest-net/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WebhookTest: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/webhooktest-net/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
